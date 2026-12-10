@@ -2,6 +2,12 @@
 
 Marketplace nhiều shop, mô phỏng giao dịch từ Source API qua PostgreSQL → Debezium → Kafka → ClickHouse. Grafana phục vụ phân tích nghiệp vụ và giám sát pipeline.
 
+## Sơ đồ hạ tầng
+
+![Hạ tầng Real-time CDC](architecture/infra.svg)
+
+Nguồn Excalidraw: [architecture/infra.excalidraw](architecture/infra.excalidraw) — mở bằng [excalidraw.com](https://excalidraw.com) (File → Open) để chỉnh, rồi export lại `infra.svg`.
+
 ## Bắt đầu ở đâu?
 
 | Mục tiêu | Điểm bắt đầu |

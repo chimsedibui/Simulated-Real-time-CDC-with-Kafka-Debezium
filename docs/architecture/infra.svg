@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 1.25 1940 1218.75" width="1940" height="1218.75" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="1.25" width="1940" height="1218.75" fill="#ffffff"/>
+<defs><marker id="ah1e1e1e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e1e1e"/></marker></defs>
+<rect x="30" y="130" width="260" height="590" rx="10" fill="none" stroke="#495057" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="320" y="130" width="250" height="590" rx="10" fill="none" stroke="#c2255c" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="600" y="130" width="320" height="590" rx="10" fill="none" stroke="#1971c2" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="950" y="130" width="320" height="590" rx="10" fill="none" stroke="#e8590c" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="1300" y="130" width="320" height="590" rx="10" fill="none" stroke="#2f9e44" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="1650" y="130" width="260" height="590" rx="10" fill="none" stroke="#6741d9" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="320" y="760" width="1590" height="260" rx="10" fill="none" stroke="#e03131" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="50" y="175" width="220" height="70" rx="10" fill="#e9ecef" stroke="#495057" stroke-width="2"/>
+<rect x="50" y="320" width="220" height="80" rx="10" fill="#e9ecef" stroke="#495057" stroke-width="2"/>
+<rect x="50" y="440" width="220" height="90" rx="10" fill="#e9ecef" stroke="#495057" stroke-width="2"/>
+<rect x="50" y="590" width="220" height="80" rx="10" fill="#e9ecef" stroke="#495057" stroke-width="2"/>
+<rect x="340" y="165" width="210" height="100" rx="10" fill="#fcc2d7" stroke="#c2255c" stroke-width="2"/>
+<rect x="620" y="175" width="280" height="70" rx="10" fill="#a5d8ff" stroke="#1971c2" stroke-width="2"/>
+<rect x="620" y="300" width="280" height="80" rx="10" fill="#a5d8ff" stroke="#1971c2" stroke-width="2"/>
+<rect x="620" y="440" width="280" height="100" rx="10" fill="#a5d8ff" stroke="#1971c2" stroke-width="2"/>
+<rect x="620" y="600" width="200" height="60" rx="10" fill="#a5d8ff" stroke="#1971c2" stroke-width="2"/>
+<rect x="970" y="175" width="280" height="70" rx="10" fill="#ffec99" stroke="#f08c00" stroke-width="2"/>
+<rect x="970" y="300" width="280" height="80" rx="10" fill="#ffd8a8" stroke="#e8590c" stroke-width="2"/>
+<rect x="970" y="440" width="280" height="100" rx="10" fill="#ffd8a8" stroke="#e8590c" stroke-width="2"/>
+<rect x="970" y="600" width="280" height="60" rx="10" fill="#ffec99" stroke="#f08c00" stroke-width="2"/>
+<rect x="1320" y="175" width="280" height="70" rx="10" fill="#99e9f2" stroke="#0c8599" stroke-width="2"/>
+<rect x="1320" y="300" width="280" height="100" rx="10" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/>
+<rect x="1320" y="470" width="280" height="80" rx="10" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2"/>
+<rect x="1670" y="300" width="220" height="110" rx="10" fill="#d0bfff" stroke="#6741d9" stroke-width="2"/>
+<rect x="340" y="800" width="1220" height="80" rx="10" fill="#ffc9c9" stroke="#e03131" stroke-width="2"/>
+<rect x="1670" y="800" width="220" height="80" rx="10" fill="#ffc9c9" stroke="#e03131" stroke-width="2"/>
+<rect x="1670" y="920" width="220" height="70" rx="10" fill="#ffc9c9" stroke="#e03131" stroke-width="2"/>
+<rect x="1240" y="920" width="320" height="70" rx="10" fill="#ffc9c9" stroke="#e03131" stroke-width="2"/>
+<polyline points="270,210.0 340,215.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="550,215.0 620,210.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="445.0,265 445.0,320 620.0,320.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="270,360.0 620,360.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="160.0,440 160.0,400" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#ah1e1e1e)"/>
+<polyline points="760.0,300 760.0,245" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="760.0,380 760.0,440" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="720.0,600 720.0,540" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#ah1e1e1e)"/>
+<polyline points="900,490.0 970,490.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1110.0,440 1110.0,380" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1110.0,540 1110.0,600" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1110.0,245 1110.0,300" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1250,340.0 1320,350.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1460.0,300 1460.0,245" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1460.0,400 1460.0,470" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)" marker-start="url(#ah1e1e1e)"/>
+<polyline points="880.0,540 880.0,700 1460.0,700 1460.0,550" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" stroke-dasharray="8 6" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1600,350.0 1670,355.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1560,840.0 1670,840.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1780.0,800 1780.0,410" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1780.0,880 1780.0,920" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<polyline points="1670,955.0 1560,955.0" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah1e1e1e)"/>
+<text text-anchor="start" font-size="30" fill="#1e1e1e" font-weight="600"><tspan x="40" y="50.0" dominant-baseline="central">Real-time CDC — Hạ tầng (Docker Compose, single host)</tspan></text>
+<text text-anchor="start" font-size="16" fill="#868e96"><tspan x="40" y="88.0" dominant-baseline="central">Mọi port bind 127.0.0.1 · secrets mount qua Docker secrets · profiles: load (simulator-load), tools (validator)</tspan></text>
+<text text-anchor="start" font-size="20" fill="#495057" font-weight="600"><tspan x="44" y="150.0" dominant-baseline="central">Actors</tspan></text>
+<text text-anchor="start" font-size="20" fill="#c2255c" font-weight="600"><tspan x="334" y="150.0" dominant-baseline="central">Gateway</tspan></text>
+<text text-anchor="start" font-size="20" fill="#1971c2" font-weight="600"><tspan x="614" y="150.0" dominant-baseline="central">Source (OLTP)</tspan></text>
+<text text-anchor="start" font-size="20" fill="#e8590c" font-weight="600"><tspan x="964" y="150.0" dominant-baseline="central">CDC &amp; Streaming</tspan></text>
+<text text-anchor="start" font-size="20" fill="#2f9e44" font-weight="600"><tspan x="1314" y="150.0" dominant-baseline="central">Warehouse</tspan></text>
+<text text-anchor="start" font-size="20" fill="#6741d9" font-weight="600"><tspan x="1664" y="150.0" dominant-baseline="central">BI</tspan></text>
+<text text-anchor="start" font-size="20" fill="#e03131" font-weight="600"><tspan x="334" y="780.0" dominant-baseline="central">Observability &amp; Alerting</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="160.0" y="200.0" dominant-baseline="central">External client</tspan><tspan x="160.0" y="220.0" dominant-baseline="central">(HTTPS)</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="160.0" y="350.0" dominant-baseline="central">Simulator :8200</tspan><tspan x="160.0" y="370.0" dominant-baseline="central">(+ simulator-load)</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="160.0" y="465.0" dominant-baseline="central">Control Center :8000</tspan><tspan x="160.0" y="485.0" dominant-baseline="central">điều khiển simulator</tspan><tspan x="160.0" y="505.0" dominant-baseline="central">live CDC feed</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="160.0" y="620.0" dominant-baseline="central">validator</tspan><tspan x="160.0" y="640.0" dominant-baseline="central">pytest · data checks</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="445.0" y="195.0" dominant-baseline="central">Traefik v3 :8443</tspan><tspan x="445.0" y="215.0" dominant-baseline="central">api.cdc.localhost</tspan><tspan x="445.0" y="235.0" dominant-baseline="central">auth.cdc.localhost</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="760.0" y="200.0" dominant-baseline="central">Identity :8300</tspan><tspan x="760.0" y="220.0" dominant-baseline="central">JWT · JWKS</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="760.0" y="330.0" dominant-baseline="central">Source API :8100</tspan><tspan x="760.0" y="350.0" dominant-baseline="central">FastAPI · idempotency</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="760.0" y="470.0" dominant-baseline="central">PostgreSQL 15 :5432</tspan><tspan x="760.0" y="490.0" dominant-baseline="central">enterprise_db · identity_db</tspan><tspan x="760.0" y="510.0" dominant-baseline="central">logical WAL · outbox</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="720.0" y="630.0" dominant-baseline="central">Adminer :8081</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1110.0" y="210.0" dominant-baseline="central">Kafka UI :8080</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1110.0" y="330.0" dominant-baseline="central">Kafka 8.3 (KRaft)</tspan><tspan x="1110.0" y="350.0" dominant-baseline="central">:29092</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1110.0" y="470.0" dominant-baseline="central">Debezium 2.7</tspan><tspan x="1110.0" y="490.0" dominant-baseline="central">on Kafka Connect :8083</tspan><tspan x="1110.0" y="510.0" dominant-baseline="central">outbox router · heartbeat</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1110.0" y="630.0" dominant-baseline="central">Schema Registry :8085</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1460.0" y="200.0" dominant-baseline="central">SeaweedFS (S3)</tspan><tspan x="1460.0" y="220.0" dominant-baseline="central">cold tier</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1460.0" y="330.0" dominant-baseline="central">ClickHouse 25.8</tspan><tspan x="1460.0" y="350.0" dominant-baseline="central">:8123 / :9000</tspan><tspan x="1460.0" y="370.0" dominant-baseline="central">bronze → snap → mart</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1460.0" y="500.0" dominant-baseline="central">warehouse-jobs</tspan><tspan x="1460.0" y="520.0" dominant-baseline="central">mart refresh · reconcile</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1780.0" y="335.0" dominant-baseline="central">Grafana 12 :3000</tspan><tspan x="1780.0" y="355.0" dominant-baseline="central">5 business dashboards</tspan><tspan x="1780.0" y="375.0" dominant-baseline="central">+ Platform Health</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="950.0" y="840.0" dominant-baseline="central">platform-exporter · kafka-exporter · node-exporter · /metrics từ source-api, identity, gateway, warehouse-jobs</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1780.0" y="840.0" dominant-baseline="central">Prometheus :9090</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1780.0" y="955.0" dominant-baseline="central">Alertmanager :9093</tspan></text>
+<text text-anchor="middle" font-size="16" fill="#1e1e1e"><tspan x="1400.0" y="955.0" dominant-baseline="central">chat-webhook → Chat</tspan></text>
+<rect x="549.2" y="201.75" width="71.60000000000001" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="585.0" y="212.5" dominant-baseline="central">/v1/auth</tspan></text>
+<rect x="428.45" y="309.25" width="33.1" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="445.0" y="320.0" dominant-baseline="central">/v1</tspan></text>
+<rect x="389.95" y="349.25" width="110.10000000000001" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="445.0" y="360.0" dominant-baseline="central">HTTP commands</tspan></text>
+<rect x="116.5" y="409.25" width="87.0" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="160.0" y="420.0" dominant-baseline="central">start/stop</tspan></text>
+<rect x="739.6" y="261.75" width="40.800000000000004" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="760.0" y="272.5" dominant-baseline="central">JWKS</tspan></text>
+<rect x="708.8" y="399.25" width="102.4" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="760.0" y="410.0" dominant-baseline="central">txn + outbox</tspan></text>
+<rect x="914.6" y="470.5" width="40.800000000000004" height="39.0" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="935.0" y="481.25" dominant-baseline="central">WAL</tspan><tspan x="935.0" y="498.75" dominant-baseline="central">slot</tspan></text>
+<rect x="1035.7" y="399.25" width="148.60000000000002" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1110.0" y="410.0" dominant-baseline="central">row · outbox · txn</tspan></text>
+<rect x="1078.05" y="559.25" width="63.900000000000006" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1110.0" y="570.0" dominant-baseline="central">schemas</tspan></text>
+<rect x="1233.8" y="334.25" width="102.4" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1285.0" y="345.0" dominant-baseline="central">Kafka engine</tspan></text>
+<rect x="1424.2" y="261.75" width="71.60000000000001" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1460.0" y="272.5" dominant-baseline="central">TTL move</tspan></text>
+<rect x="1072.6" y="689.25" width="194.8" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1170.0" y="700.0" dominant-baseline="central">read-only reconciliation</tspan></text>
+<rect x="1618.45" y="341.75" width="33.1" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1635.0" y="352.5" dominant-baseline="central">SQL</tspan></text>
+<rect x="1586.9" y="829.25" width="56.2" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1615.0" y="840.0" dominant-baseline="central">scrape</tspan></text>
+<rect x="1748.05" y="594.25" width="63.900000000000006" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1780.0" y="605.0" dominant-baseline="central">metrics</tspan></text>
+<rect x="1751.9" y="889.25" width="56.2" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1780.0" y="900.0" dominant-baseline="central">alerts</tspan></text>
+<rect x="1583.05" y="944.25" width="63.900000000000006" height="21.5" rx="4" fill="#ffffff"/><text text-anchor="middle" font-size="14" fill="#1e1e1e"><tspan x="1615.0" y="955.0" dominant-baseline="central">webhook</tspan></text>
+</svg>
